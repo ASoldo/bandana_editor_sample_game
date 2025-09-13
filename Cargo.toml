@@ -1,0 +1,27 @@
+[package]
+name = "sample_game"
+version = "0.1.0"
+edition = "2024"
+default-run = "sample_game"
+
+[dependencies]
+bevy = "0.16.1"
+ron = "0.11.0"
+serde = { version = "1.0.219", features = ["derive"] }
+
+# Editor metadata crates
+bandana_meta = { path = "../bandana_meta_workspace/bandana_meta" }
+bandana_meta_macros = { path = "../bandana_meta_workspace/bandana_meta_macros" }
+
+# Only needed when exporting schema; kept optional and enabled via the feature below.
+inventory = { version = "0.3.21", optional = true }
+
+[features]
+editor-bridge = []
+# Turns on inventory collection inside bandana_meta and this crate.
+bandana_export = ["bandana_meta/bandana_export", "dep:inventory"]
+
+# Extra binary used only to export the schema (doesn't run the game).
+[[bin]]
+name = "export_schema"
+path = "src/bin/export_schema.rs"

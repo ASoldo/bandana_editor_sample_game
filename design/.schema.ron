@@ -1,0 +1,29 @@
+Schema(
+  scripts: [
+    ScriptMeta(
+      name: "Animal",
+      rust_symbol: "export_schema::scripts::Animal",
+      params: [],
+    ),
+    ScriptMeta(
+      name: "Person",
+      rust_symbol: "export_schema::scripts::Person",
+      params: [],
+    ),
+    ScriptMeta(
+      name: "Andrej",
+      rust_symbol: "export_schema::scripts::Andrej",
+      params: [],
+    ),
+    ScriptMeta(
+      name: "Teleport",
+      rust_symbol: "export_schema::scripts::Teleport",
+      params: [],
+    ),
+    ScriptMeta(
+      name: "Coin",
+      rust_symbol: "export_schema::scripts::Coin",
+      params: [],
+    ),
+  ],
+)

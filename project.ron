@@ -1,0 +1,6 @@
+(
+    name: "sample_game",
+    entry: "src/main.rs",
+    bevy_version: "latest",
+)
+
